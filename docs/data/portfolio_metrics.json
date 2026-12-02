@@ -1,62 +1,62 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "lookback": {
     "start": "2026-06-04",
-    "end": "2026-11-30",
-    "n_days": 127,
-    "years": 0.504
+    "end": "2026-12-01",
+    "n_days": 128,
+    "years": 0.5079
   },
   "risk_free": {
     "mode": "tbill_3m",
-    "annual_rate": 0.038508,
+    "annual_rate": 0.038536,
     "fallback_used": false
   },
   "cashflow_adjusted": false,
   "portfolio": {
-    "ann_return": -2.3595,
-    "ann_vol": 1.3491,
-    "cagr": -0.9653,
+    "ann_return": -2.302,
+    "ann_vol": 1.3444,
+    "cagr": -0.963,
     "max_drawdown": -0.8369,
     "sharpe": {
-      "value": -1.7776,
-      "se": 1.413,
+      "value": -1.741,
+      "se": 1.4073,
       "ci95": [
-        -4.5472,
-        0.992
+        -4.4994,
+        1.0174
       ]
     },
-    "sortino": -2.1921
+    "sortino": -2.1479
   },
   "benchmarks": {
     "SPY": {
-      "sharpe": -0.4642,
-      "ann_return": -0.0414,
-      "ann_vol": 0.1721
+      "sharpe": -0.3643,
+      "ann_return": -0.0241,
+      "ann_vol": 0.1719
     },
     "SOXX": {
-      "sharpe": -0.9182,
-      "ann_return": -0.5571,
-      "ann_vol": 0.6487
+      "sharpe": -0.7514,
+      "ann_return": -0.4502,
+      "ann_vol": 0.6504
     },
     "QQQ": {
-      "sharpe": -0.82,
-      "ann_return": -0.1965,
-      "ann_vol": 0.2866
+      "sharpe": -0.6866,
+      "ann_return": -0.1583,
+      "ann_vol": 0.2867
     }
   },
   "information_ratio": {
     "benchmark": "SOXX",
-    "ir": -1.4718,
-    "t_stat": -1.0283,
+    "ir": -1.5142,
+    "t_stat": -1.0622,
     "significant": false,
-    "ann_active_return": -1.8792,
-    "tracking_error": 1.2768,
-    "note": "IR=-1.47、樣本 0.5 年 → t≈-1.03，尚在雜訊範圍"
+    "ann_active_return": -1.9261,
+    "tracking_error": 1.272,
+    "note": "IR=-1.51、樣本 0.5 年 → t≈-1.06，尚在雜訊範圍"
   },
   "treynor": {
     "benchmark": "SPY",
-    "beta": 2.082,
-    "value": -1.1887,
+    "beta": 2.0889,
+    "value": -1.156,
     "warning": "組合未充分分散，β 未涵蓋特異風險，此值偏樂觀，僅供參考"
   },
   "rolling_sharpe": {
@@ -188,9 +188,11 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "portfolio": [
+      null,
       null,
       null,
       null,
@@ -446,9 +448,11 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "SOXX": [
+      null,
       null,
       null,
       null,
