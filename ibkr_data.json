@@ -1,68 +1,182 @@
 {
-  "fetched_at": "2026-11-30 16:03 ET",
+  "fetched_at": "2026-12-03 16:02 ET",
   "summary": {
     "currency": "USD",
-    "net_liquidation": 19382.18,
-    "gross_position_value": 16017.95,
-    "total_cash_value": 3377.98,
-    "available_funds": 8966.9,
-    "buying_power": 35867.58,
+    "net_liquidation": 20387.16,
+    "gross_position_value": 20894.72,
+    "total_cash_value": -523.67,
+    "available_funds": 4607.02,
+    "buying_power": 18428.07,
     "dividends": 0.0,
-    "leverage": "0.83"
+    "leverage": "1.02"
   },
   "positions": [
     {
       "symbol": "MRNX",
-      "position": 45.0,
-      "average_price": 167.764447,
-      "market_price": 180.649994,
-      "market_value": 8129.249725,
-      "unrealized_pnl": 579.849626,
-      "daily_pnl": 673.399625,
+      "position": 65.0,
+      "average_price": 171.252311,
+      "market_price": 183.199997,
+      "market_value": 11907.999802,
+      "unrealized_pnl": 776.599602,
+      "daily_pnl": -529.600198,
       "currency": "USD"
     },
     {
-      "symbol": "SOXL",
-      "position": 100.0,
-      "average_price": 39.310003,
-      "market_price": 39.200001,
-      "market_value": 3920.000075,
-      "unrealized_pnl": -11.000225,
-      "daily_pnl": -11.000225,
+      "symbol": "BITU",
+      "position": 500.0,
+      "average_price": 6.005003,
+      "market_price": 5.5209,
+      "market_value": 2760.449875,
+      "unrealized_pnl": -242.051638,
+      "daily_pnl": -276.865825,
       "currency": "USD"
     },
     {
       "symbol": "NET",
       "position": 6.0,
       "average_price": 305.19605,
-      "market_price": 331.059998,
-      "market_value": 1986.359985,
-      "unrealized_pnl": 155.183685,
-      "daily_pnl": 205.619985,
+      "market_price": 375.899994,
+      "market_value": 2255.399963,
+      "unrealized_pnl": 424.223663,
+      "daily_pnl": 275.519963,
       "currency": "USD"
     },
     {
       "symbol": "PLTR",
       "position": 6.0,
       "average_price": 202.023333,
-      "market_price": 167.935593,
-      "market_value": 1007.613556,
-      "unrealized_pnl": -204.526444,
-      "daily_pnl": -25.406444,
+      "market_price": 181.699997,
+      "market_value": 1090.199982,
+      "unrealized_pnl": -121.940018,
+      "daily_pnl": -12.840018,
       "currency": "USD"
     },
     {
       "symbol": "CRWD",
       "position": 4.0,
       "average_price": 249.40525,
-      "market_price": 235.240005,
-      "market_value": 940.960022,
-      "unrealized_pnl": -56.660978,
-      "daily_pnl": 72.160022,
+      "market_price": 271.0,
+      "market_value": 1084.0,
+      "unrealized_pnl": 86.379,
+      "daily_pnl": 127.0,
+      "currency": "USD"
+    },
+    {
+      "symbol": "ETHU",
+      "position": 100.0,
+      "average_price": 10.210003,
+      "market_price": 10.15,
+      "market_value": 1014.99996,
+      "unrealized_pnl": -6.00034,
+      "daily_pnl": -6.00034,
+      "currency": "USD"
+    },
+    {
+      "symbol": "SOXL",
+      "position": 15.0,
+      "average_price": 42.381828,
+      "market_price": 47.450001,
+      "market_value": 711.750011,
+      "unrealized_pnl": 76.022586,
+      "daily_pnl": 165.185211,
+      "currency": "USD"
+    },
+    {
+      "symbol": "UGL",
+      "position": 0.0,
+      "average_price": 0.0,
+      "market_price": 36.09,
+      "market_value": 0.0,
+      "unrealized_pnl": -5.4e-05,
+      "daily_pnl": 15.7122,
       "currency": "USD"
     }
   ],
   "trades": [
+    {
+      "symbol": "BITU",
+      "side": "SELL",
+      "size": 500.0,
+      "price": 5.9405,
+      "trade_time": "2026-12-03T17:02:02Z"
+    },
+    {
+      "symbol": "SOXL",
+      "side": "SELL",
+      "size": 15.0,
+      "price": 47.83,
+      "trade_time": "2026-12-03T16:35:52Z"
+    },
+    {
+      "symbol": "ETHU",
+      "side": "BUY",
+      "size": 100.0,
+      "price": 10.2,
+      "trade_time": "2026-12-03T16:31:31Z"
+    },
+    {
+      "symbol": "BITU",
+      "side": "BUY",
+      "size": 1000.0,
+      "price": 6.0,
+      "trade_time": "2026-12-03T16:12:09Z"
+    },
+    {
+      "symbol": "MRNX",
+      "side": "BUY",
+      "size": 5.0,
+      "price": 170.0,
+      "trade_time": "2026-12-03T15:57:32Z"
+    },
+    {
+      "symbol": "UGL",
+      "side": "SELL",
+      "size": 50.0,
+      "price": 36.355,
+      "trade_time": "2026-12-03T15:52:28Z"
+    },
+    {
+      "symbol": "UGL",
+      "side": "BUY",
+      "size": 50.0,
+      "price": 36.0,
+      "trade_time": "2026-12-03T10:59:42Z"
+    },
+    {
+      "symbol": "SOXL",
+      "side": "SELL",
+      "size": 120.0,
+      "price": 42.88,
+      "trade_time": "2026-12-02T14:39:40Z"
+    },
+    {
+      "symbol": "SOXL",
+      "side": "BUY",
+      "size": 17.0,
+      "price": 42.37,
+      "trade_time": "2026-12-01T14:30:00Z"
+    },
+    {
+      "symbol": "SOXL",
+      "side": "BUY",
+      "size": 2.0,
+      "price": 42.37,
+      "trade_time": "2026-12-01T14:30:00Z"
+    },
+    {
+      "symbol": "SOXL",
+      "side": "BUY",
+      "size": 31.0,
+      "price": 42.37,
+      "trade_time": "2026-12-01T14:30:00Z"
+    },
+    {
+      "symbol": "MRNX",
+      "side": "BUY",
+      "size": 15.0,
+      "price": 182.0,
+      "trade_time": "2026-12-01T10:26:21Z"
+    },
     {
       "symbol": "MRNX",
       "side": "BUY",
@@ -4248,34 +4362,6 @@
       "size": 7.0,
       "price": 209.045,
       "trade_time": "2026-09-08T15:57:06Z"
-    },
-    {
-      "symbol": "BE",
-      "side": "SELL",
-      "size": 1.0,
-      "price": 210.17,
-      "trade_time": "2026-09-01T19:46:49Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "SELL",
-      "size": 2.0,
-      "price": 93.7,
-      "trade_time": "2026-09-01T19:46:49Z"
-    },
-    {
-      "symbol": "BE",
-      "side": "SELL",
-      "size": 1.0,
-      "price": 210.17,
-      "trade_time": "2026-09-01T19:46:46Z"
-    },
-    {
-      "symbol": "CRWD",
-      "side": "SELL",
-      "size": 3.0,
-      "price": 215.115,
-      "trade_time": "2026-09-01T19:46:46Z"
     }
   ]
 }
