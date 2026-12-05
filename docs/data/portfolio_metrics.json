@@ -1,62 +1,62 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "lookback": {
     "start": "2026-06-04",
-    "end": "2026-12-03",
-    "n_days": 130,
-    "years": 0.5159
+    "end": "2026-12-04",
+    "n_days": 131,
+    "years": 0.5198
   },
   "risk_free": {
     "mode": "tbill_3m",
-    "annual_rate": 0.03859,
+    "annual_rate": 0.038617,
     "fallback_used": false
   },
   "cashflow_adjusted": false,
   "portfolio": {
-    "ann_return": -2.2127,
-    "ann_vol": 1.3356,
-    "cagr": -0.959,
+    "ann_return": -2.2376,
+    "ann_vol": 1.3306,
+    "cagr": -0.9597,
     "max_drawdown": -0.8369,
     "sharpe": {
-      "value": -1.6856,
-      "se": 1.3962,
+      "value": -1.7107,
+      "se": 1.391,
       "ci95": [
-        -4.4222,
-        1.0509
+        -4.4371,
+        1.0156
       ]
     },
-    "sortino": -2.0819
+    "sortino": -2.1122
   },
   "benchmarks": {
     "SPY": {
-      "sharpe": -0.3632,
-      "ann_return": -0.0233,
-      "ann_vol": 0.1705
+      "sharpe": -0.5352,
+      "ann_return": -0.0529,
+      "ann_vol": 0.1711
     },
     "SOXX": {
-      "sharpe": -0.6865,
-      "ann_return": -0.4071,
-      "ann_vol": 0.6492
+      "sharpe": -0.8779,
+      "ann_return": -0.5346,
+      "ann_vol": 0.6529
     },
     "QQQ": {
-      "sharpe": -0.6596,
-      "ann_return": -0.1493,
-      "ann_vol": 0.2848
+      "sharpe": -0.8361,
+      "ann_return": -0.2005,
+      "ann_vol": 0.286
     }
   },
   "information_ratio": {
     "benchmark": "SOXX",
-    "ir": -1.4797,
-    "t_stat": -1.0463,
+    "ir": -1.4022,
+    "t_stat": -0.9955,
     "significant": false,
-    "ann_active_return": -1.8758,
-    "tracking_error": 1.2677,
-    "note": "IR=-1.48、樣本 0.5 年 → t≈-1.05，尚在雜訊範圍"
+    "ann_active_return": -1.7735,
+    "tracking_error": 1.2648,
+    "note": "IR=-1.40、樣本 0.5 年 → t≈-1.00，尚在雜訊範圍"
   },
   "treynor": {
     "benchmark": "SPY",
-    "beta": 2.0882,
-    "value": -1.1117,
+    "beta": 2.0695,
+    "value": -1.1339,
     "warning": "組合未充分分散，β 未涵蓋特異風險，此值偏樂觀，僅供參考"
   },
   "rolling_sharpe": {
@@ -191,9 +191,11 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
     ],
     "portfolio": [
+      null,
       null,
       null,
       null,
@@ -455,9 +457,11 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "SOXX": [
+      null,
       null,
       null,
       null,
