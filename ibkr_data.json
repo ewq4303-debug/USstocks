@@ -1,108 +1,99 @@
 {
-  "fetched_at": "2026-12-04 16:03 ET",
+  "fetched_at": "2026-12-07 16:02 ET",
   "summary": {
     "currency": "USD",
-    "net_liquidation": 19803.78,
-    "gross_position_value": 17754.36,
-    "total_cash_value": 2037.79,
-    "available_funds": 7041.77,
-    "buying_power": 28167.07,
+    "net_liquidation": 20399.58,
+    "gross_position_value": 18759.31,
+    "total_cash_value": 1609.32,
+    "available_funds": 5112.75,
+    "buying_power": 20451.02,
     "dividends": 0.0,
-    "leverage": "0.9"
+    "leverage": "0.92"
   },
   "positions": [
     {
       "symbol": "MRNX",
-      "position": 60.0,
-      "average_price": 192.846413,
-      "market_price": 194.759995,
-      "market_value": 11685.59967,
-      "unrealized_pnl": 114.81491,
-      "daily_pnl": 193.40537,
+      "position": 65.0,
+      "average_price": 194.225643,
+      "market_price": 199.628601,
+      "market_value": 12975.859068,
+      "unrealized_pnl": 351.192268,
+      "daily_pnl": 340.326903,
       "currency": "USD"
     },
     {
       "symbol": "NET",
       "position": 6.0,
       "average_price": 305.19605,
-      "market_price": 382.970001,
-      "market_value": 2297.820007,
-      "unrealized_pnl": 466.643707,
-      "daily_pnl": 55.920007,
+      "market_price": 362.299988,
+      "market_value": 2173.799927,
+      "unrealized_pnl": 342.623627,
+      "daily_pnl": -130.260073,
       "currency": "USD"
     },
     {
-      "symbol": "SOXS",
-      "position": 30.0,
-      "average_price": 46.216667,
-      "market_price": 46.621101,
-      "market_value": 1398.633042,
-      "unrealized_pnl": 12.133045,
-      "daily_pnl": 78.565042,
+      "symbol": "ANTD",
+      "position": 200.0,
+      "average_price": 7.053754,
+      "market_price": 7.34,
+      "market_value": 1468.00003,
+      "unrealized_pnl": 57.24933,
+      "daily_pnl": 103.74953,
       "currency": "USD"
     },
     {
       "symbol": "PLTR",
       "position": 6.0,
       "average_price": 202.023333,
-      "market_price": 177.509995,
-      "market_value": 1065.059967,
-      "unrealized_pnl": -147.080033,
-      "daily_pnl": -25.560033,
+      "market_price": 177.440002,
+      "market_value": 1064.640015,
+      "unrealized_pnl": -147.499985,
+      "daily_pnl": -2.879985,
       "currency": "USD"
     },
     {
       "symbol": "CRWD",
       "position": 4.0,
       "average_price": 249.40525,
-      "market_price": 266.0,
-      "market_value": 1064.0,
-      "unrealized_pnl": 66.379,
-      "daily_pnl": -22.48,
+      "market_price": 245.419998,
+      "market_value": 981.679993,
+      "unrealized_pnl": -15.941007,
+      "daily_pnl": -87.560007,
       "currency": "USD"
     },
     {
-      "symbol": "ANTD",
-      "position": 50.0,
-      "average_price": 7.72455,
-      "market_price": 6.33,
-      "market_value": 316.499995,
-      "unrealized_pnl": -69.727505,
-      "daily_pnl": -421.592505,
-      "currency": "USD"
-    },
-    {
-      "symbol": "BITU",
+      "symbol": "SOXS",
       "position": 0.0,
       "average_price": 0.0,
-      "market_price": 4.75,
+      "market_price": 52.419998,
       "market_value": 0.0,
-      "unrealized_pnl": 4.4e-05,
-      "daily_pnl": -125.0562,
-      "currency": "USD"
-    },
-    {
-      "symbol": "ETHU",
-      "position": 0.0,
-      "average_price": 0.0,
-      "market_price": 9.05,
-      "market_value": 0.0,
-      "unrealized_pnl": -6e-06,
-      "daily_pnl": -57.02,
-      "currency": "USD"
-    },
-    {
-      "symbol": "SOXL",
-      "position": 0.0,
-      "average_price": 0.0,
-      "market_price": 38.145,
-      "market_value": 0.0,
-      "unrealized_pnl": -7e-06,
-      "daily_pnl": -130.4471,
+      "unrealized_pnl": 4.8e-05,
+      "daily_pnl": 177.4676,
       "currency": "USD"
     }
   ],
   "trades": [
+    {
+      "symbol": "MRNX",
+      "side": "BUY",
+      "size": 5.0,
+      "price": 190.0,
+      "trade_time": "2026-12-07T15:45:11Z"
+    },
+    {
+      "symbol": "ANTD",
+      "side": "BUY",
+      "size": 150.0,
+      "price": 6.975,
+      "trade_time": "2026-12-07T14:46:59Z"
+    },
+    {
+      "symbol": "SOXS",
+      "side": "SELL",
+      "size": 30.0,
+      "price": 52.36,
+      "trade_time": "2026-12-07T14:46:27Z"
+    },
     {
       "symbol": "SOXS",
       "side": "BUY",
