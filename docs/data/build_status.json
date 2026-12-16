@@ -3,13 +3,13 @@
     "fetch_nav": {
       "ok": true,
       "message": "IBKR Flex NAV updated",
-      "updated_at": "2026-12-15T12:56:56Z"
+      "updated_at": "2026-12-16T03:15:43Z"
     },
     "compute_metrics": {
       "ok": true,
       "message": "portfolio metrics updated",
-      "updated_at": "2026-12-15T12:56:58Z"
+      "updated_at": "2026-12-16T03:15:44Z"
     }
   },
-  "updated_at": "2026-12-15T12:56:58Z"
+  "updated_at": "2026-12-16T03:15:44Z"
 }
