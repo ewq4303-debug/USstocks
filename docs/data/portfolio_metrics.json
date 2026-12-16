@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "lookback": {
     "start": "2026-06-04",
-    "end": "2026-12-14",
-    "n_days": 137,
-    "years": 0.5437
+    "end": "2026-12-15",
+    "n_days": 138,
+    "years": 0.5476
   },
   "risk_free": {
     "mode": "tbill_3m",
@@ -13,19 +13,19 @@
   },
   "cashflow_adjusted": false,
   "portfolio": {
-    "ann_return": -2.4811,
-    "ann_vol": 1.3078,
-    "cagr": -0.9675,
-    "max_drawdown": -0.8522,
+    "ann_return": -2.5609,
+    "ann_vol": 1.3043,
+    "cagr": -0.9698,
+    "max_drawdown": -0.8601,
     "sharpe": {
-      "value": -1.9269,
-      "se": 1.3612,
+      "value": -1.9932,
+      "se": 1.3566,
       "ci95": [
-        -4.5949,
-        0.7412
+        -4.6522,
+        0.6659
       ]
     },
-    "sortino": -2.368
+    "sortino": -2.4462
   },
   "benchmarks": {
     "SPY": {
@@ -198,9 +198,11 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "portfolio": [
+      null,
       null,
       null,
       null,
@@ -476,9 +478,11 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "SOXX": [
+      null,
       null,
       null,
       null,
