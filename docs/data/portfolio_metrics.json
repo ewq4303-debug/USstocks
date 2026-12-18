@@ -1,62 +1,62 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "lookback": {
     "start": "2026-06-04",
-    "end": "2026-12-16",
-    "n_days": 139,
-    "years": 0.5516
+    "end": "2026-12-17",
+    "n_days": 140,
+    "years": 0.5556
   },
   "risk_free": {
     "mode": "tbill_3m",
-    "annual_rate": 0.038839,
+    "annual_rate": 0.038867,
     "fallback_used": false
   },
   "cashflow_adjusted": false,
   "portfolio": {
-    "ann_return": -2.6398,
-    "ann_vol": 1.3009,
-    "cagr": -0.972,
-    "max_drawdown": -0.8676,
+    "ann_return": -2.624,
+    "ann_vol": 1.2963,
+    "cagr": -0.9714,
+    "max_drawdown": -0.8678,
     "sharpe": {
-      "value": -2.0591,
-      "se": 1.3521,
+      "value": -2.0543,
+      "se": 1.3472,
       "ci95": [
-        -4.7092,
-        0.591
+        -4.6949,
+        0.5863
       ]
     },
-    "sortino": -2.5237
+    "sortino": -2.5178
   },
   "benchmarks": {
     "SPY": {
-      "sharpe": -0.9864,
-      "ann_return": -0.1322,
-      "ann_vol": 0.1734
+      "sharpe": -0.6095,
+      "ann_return": -0.07,
+      "ann_vol": 0.1787
     },
     "SOXX": {
-      "sharpe": -0.8252,
-      "ann_return": -0.4988,
-      "ann_vol": 0.6515
+      "sharpe": -0.5638,
+      "ann_return": -0.3334,
+      "ann_vol": 0.6603
     },
     "QQQ": {
-      "sharpe": -0.9488,
-      "ann_return": -0.2312,
-      "ann_vol": 0.2846
+      "sharpe": -0.6404,
+      "ann_return": -0.147,
+      "ann_vol": 0.2902
     }
   },
   "information_ratio": {
     "benchmark": "SOXX",
-    "ir": -1.774,
-    "t_stat": -1.2985,
+    "ir": -1.8925,
+    "t_stat": -1.3903,
     "significant": false,
-    "ann_active_return": -2.2193,
-    "tracking_error": 1.251,
-    "note": "IR=-1.77、樣本 0.5 年 → t≈-1.30，尚在雜訊範圍"
+    "ann_active_return": -2.3678,
+    "tracking_error": 1.2511,
+    "note": "IR=-1.89、樣本 0.5 年 → t≈-1.39，尚在雜訊範圍"
   },
   "treynor": {
     "benchmark": "SPY",
-    "beta": 2.0055,
-    "value": -1.3746,
+    "beta": 1.8922,
+    "value": -1.4481,
     "warning": "組合未充分分散，β 未涵蓋特異風險，此值偏樂觀，僅供參考"
   },
   "rolling_sharpe": {
@@ -200,9 +200,11 @@
       "2026-12-11",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "portfolio": [
+      null,
       null,
       null,
       null,
@@ -482,9 +484,11 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "SOXX": [
+      null,
       null,
       null,
       null,
