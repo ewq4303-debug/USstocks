@@ -1,15 +1,15 @@
 {
   "steps": {
     "fetch_nav": {
-      "ok": true,
-      "message": "IBKR Flex NAV updated",
-      "updated_at": "2026-12-18T07:14:29Z"
+      "ok": false,
+      "message": "✗ Flex error 1012: Token has expired.   → 致命錯誤 (token 過期/無效/IP 限制/query 無效)，需人工處理 ",
+      "updated_at": "2026-12-18T14:27:52Z"
     },
     "compute_metrics": {
       "ok": true,
       "message": "portfolio metrics updated",
-      "updated_at": "2026-12-18T07:14:31Z"
+      "updated_at": "2026-12-18T14:27:54Z"
     }
   },
-  "updated_at": "2026-12-18T07:14:31Z"
+  "updated_at": "2026-12-18T14:27:54Z"
 }
