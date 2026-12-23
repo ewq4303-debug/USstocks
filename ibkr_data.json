@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-22 16:02 ET",
+  "fetched_at": "2026-12-23 16:02 ET",
   "summary": {
     "currency": "USD",
-    "net_liquidation": 12460.58,
-    "gross_position_value": 16261.25,
+    "net_liquidation": 12055.56,
+    "gross_position_value": 15851.75,
     "total_cash_value": -3874.15,
-    "available_funds": 650.19,
-    "buying_power": 2600.75,
+    "available_funds": 552.05,
+    "buying_power": 2208.21,
     "dividends": 0.0,
     "leverage": "1.31"
   },
@@ -15,50 +15,40 @@
       "symbol": "SOXS",
       "position": 250.0,
       "average_price": 38.052003,
-      "market_price": 37.73,
-      "market_value": 9432.499888,
-      "unrealized_pnl": -80.500912,
-      "daily_pnl": -80.500912,
+      "market_price": 35.789902,
+      "market_value": 8947.475437,
+      "unrealized_pnl": -565.525363,
+      "daily_pnl": -492.524563,
       "currency": "USD"
     },
     {
       "symbol": "MRNX",
       "position": 35.0,
-      "average_price": 198.089711,
-      "market_price": 183.600006,
-      "market_value": 6426.000214,
-      "unrealized_pnl": -507.13966,
-      "daily_pnl": null,
+      "average_price": 197.850146,
+      "market_price": 184.914597,
+      "market_value": 6472.010879,
+      "unrealized_pnl": -452.744221,
+      "daily_pnl": 46.010879,
       "currency": "USD"
     },
     {
       "symbol": "CRWD",
       "position": 1.0,
       "average_price": 237.0,
-      "market_price": 251.800003,
-      "market_value": 251.800003,
-      "unrealized_pnl": 14.800003,
-      "daily_pnl": -4.319997,
+      "market_price": 257.070007,
+      "market_value": 257.070007,
+      "unrealized_pnl": 20.070007,
+      "daily_pnl": 3.610007,
       "currency": "USD"
     },
     {
       "symbol": "NET",
       "position": 0.1,
       "average_price": 241.45,
-      "market_price": 388.179993,
-      "market_value": 38.817999,
-      "unrealized_pnl": 14.672999,
-      "daily_pnl": -0.982001,
-      "currency": "USD"
-    },
-    {
-      "symbol": "SOXL",
-      "position": 0.0,
-      "average_price": 0.0,
-      "market_price": 38.209702,
-      "market_value": 0.0,
-      "unrealized_pnl": 0.0,
-      "daily_pnl": -394.4559,
+      "market_price": 395.320007,
+      "market_value": 39.532001,
+      "unrealized_pnl": 15.387001,
+      "daily_pnl": 0.673001,
       "currency": "USD"
     }
   ],
@@ -327,7 +317,7 @@
       "side": "BUY",
       "size": 15.0,
       "price": 99.9,
-      "trade_time": "2026-12-16T15:43:48Z"
+      "trade_time": "2026-12-16T15:43:47Z"
     },
     {
       "symbol": "SOXL",
@@ -3310,97 +3300,6 @@
       "size": 100.0,
       "price": 34.45,
       "trade_time": "2026-09-24T16:52:39Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "BUY",
-      "size": 15.0,
-      "price": 136.0,
-      "trade_time": "2026-09-23T14:12:47Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "BUY",
-      "size": 15.0,
-      "price": 139.0,
-      "trade_time": "2026-09-23T14:03:40Z"
-    },
-    {
-      "symbol": "GOOG",
-      "side": "SELL",
-      "size": 4.0,
-      "price": 3.23,
-      "trade_time": "2026-09-23T14:03:19Z"
-    },
-    {
-      "symbol": "GOOG",
-      "side": "SELL",
-      "size": 4.0,
-      "price": 3.23,
-      "trade_time": "2026-09-23T14:03:19Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "BUY",
-      "size": 4.0,
-      "price": 139.0,
-      "trade_time": "2026-09-23T13:58:30Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "BUY",
-      "size": 1.0,
-      "price": 139.0,
-      "trade_time": "2026-09-23T13:58:30Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "BUY",
-      "size": 10.0,
-      "price": 139.0,
-      "trade_time": "2026-09-23T13:58:30Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "BUY",
-      "size": 15.0,
-      "price": 138.0,
-      "trade_time": "2026-09-23T13:51:17Z"
-    },
-    {
-      "symbol": "SOXL",
-      "side": "SELL",
-      "size": 50.0,
-      "price": 144.52,
-      "trade_time": "2026-09-23T13:49:44Z"
-    },
-    {
-      "symbol": "MUU",
-      "side": "SELL",
-      "size": 280.0,
-      "price": 38.24,
-      "trade_time": "2026-09-23T13:49:22Z"
-    },
-    {
-      "symbol": "SOXL",
-      "side": "SELL",
-      "size": 20.0,
-      "price": 145.79,
-      "trade_time": "2026-09-23T13:41:32Z"
-    },
-    {
-      "symbol": "SOXL",
-      "side": "SELL",
-      "size": 20.0,
-      "price": 145.8,
-      "trade_time": "2026-09-23T13:41:32Z"
-    },
-    {
-      "symbol": "SOXL",
-      "side": "SELL",
-      "size": 15.0,
-      "price": 146.0,
-      "trade_time": "2026-09-23T12:29:51Z"
     }
   ]
 }
