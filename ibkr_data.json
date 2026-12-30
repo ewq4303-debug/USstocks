@@ -1,54 +1,54 @@
 {
-  "fetched_at": "2026-12-29 16:02 ET",
+  "fetched_at": "2026-12-30 16:02 ET",
   "summary": {
     "currency": "USD",
-    "net_liquidation": 12468.95,
-    "gross_position_value": 16216.15,
+    "net_liquidation": 13382.34,
+    "gross_position_value": 17129.54,
     "total_cash_value": -3874.15,
-    "available_funds": 1381.65,
-    "buying_power": 5526.59,
+    "available_funds": 1346.74,
+    "buying_power": 5386.96,
     "dividends": 42.42,
-    "leverage": "1.3"
+    "leverage": "1.28"
   },
   "positions": [
     {
       "symbol": "SOXS",
       "position": 250.0,
       "average_price": 38.052003,
-      "market_price": 38.150002,
-      "market_value": 9537.500388,
-      "unrealized_pnl": 24.499588,
-      "daily_pnl": 560.600388,
+      "market_price": 39.938499,
+      "market_value": 9984.624863,
+      "unrealized_pnl": 471.624062,
+      "daily_pnl": 469.624863,
       "currency": "USD"
     },
     {
       "symbol": "MRNX",
       "position": 35.0,
       "average_price": 197.850146,
-      "market_price": 181.589996,
-      "market_value": 6355.649872,
-      "unrealized_pnl": -569.105228,
-      "daily_pnl": null,
+      "market_price": 193.619995,
+      "market_value": 6776.699828,
+      "unrealized_pnl": -148.055272,
+      "daily_pnl": 421.049828,
       "currency": "USD"
     },
     {
       "symbol": "CRWD",
       "position": 1.0,
       "average_price": 237.0,
-      "market_price": 262.75,
-      "market_value": 262.75,
-      "unrealized_pnl": 25.75,
-      "daily_pnl": 3.47,
+      "market_price": 272.153809,
+      "market_value": 272.153809,
+      "unrealized_pnl": 35.153809,
+      "daily_pnl": 9.023809,
       "currency": "USD"
     },
     {
       "symbol": "NET",
       "position": 0.1,
       "average_price": 241.45,
-      "market_price": 397.359985,
-      "market_value": 39.735999,
-      "unrealized_pnl": 15.590999,
-      "daily_pnl": 0.353999,
+      "market_price": 416.779999,
+      "market_value": 41.678,
+      "unrealized_pnl": 17.533,
+      "daily_pnl": 1.924,
       "currency": "USD"
     }
   ],
@@ -2607,62 +2607,6 @@
       "size": 100.0,
       "price": 4.7,
       "trade_time": "2026-10-01T14:07:51Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "SELL",
-      "size": 30.0,
-      "price": 140.0,
-      "trade_time": "2026-09-30T18:40:06Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "SELL",
-      "size": 20.0,
-      "price": 138.0,
-      "trade_time": "2026-09-30T17:33:17Z"
-    },
-    {
-      "symbol": "SOXL",
-      "side": "SELL",
-      "size": 50.0,
-      "price": 146.0,
-      "trade_time": "2026-09-30T16:41:05Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "BUY",
-      "size": 10.0,
-      "price": 131.585,
-      "trade_time": "2026-09-30T16:28:30Z"
-    },
-    {
-      "symbol": "GLND",
-      "side": "BUY",
-      "size": 713.0,
-      "price": 4.8,
-      "trade_time": "2026-09-30T14:48:56Z"
-    },
-    {
-      "symbol": "GLND",
-      "side": "BUY",
-      "size": 237.0,
-      "price": 4.8,
-      "trade_time": "2026-09-30T14:48:56Z"
-    },
-    {
-      "symbol": "GLND",
-      "side": "BUY",
-      "size": 50.0,
-      "price": 4.8,
-      "trade_time": "2026-09-30T14:48:56Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "BUY",
-      "size": 10.0,
-      "price": 135.5,
-      "trade_time": "2026-09-30T14:32:04Z"
     }
   ]
 }
