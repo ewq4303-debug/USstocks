@@ -1,54 +1,54 @@
 {
-  "fetched_at": "2026-12-30 16:02 ET",
+  "fetched_at": "2026-12-31 16:02 ET",
   "summary": {
     "currency": "USD",
-    "net_liquidation": 13382.34,
-    "gross_position_value": 17129.54,
+    "net_liquidation": 13394.83,
+    "gross_position_value": 16660.95,
     "total_cash_value": -3874.15,
-    "available_funds": 1346.74,
-    "buying_power": 5386.96,
-    "dividends": 42.42,
-    "leverage": "1.28"
+    "available_funds": 1350.84,
+    "buying_power": 5403.35,
+    "dividends": 524.72,
+    "leverage": "1.24"
   },
   "positions": [
     {
       "symbol": "SOXS",
       "position": 250.0,
       "average_price": 38.052003,
-      "market_price": 39.938499,
-      "market_value": 9984.624863,
-      "unrealized_pnl": 471.624062,
-      "daily_pnl": 469.624863,
+      "market_price": 41.869999,
+      "market_value": 10467.499738,
+      "unrealized_pnl": 954.498938,
+      "daily_pnl": 504.999737,
       "currency": "USD"
     },
     {
       "symbol": "MRNX",
       "position": 35.0,
       "average_price": 197.850146,
-      "market_price": 193.619995,
-      "market_value": 6776.699828,
-      "unrealized_pnl": -148.055272,
-      "daily_pnl": 421.049828,
+      "market_price": 168.080002,
+      "market_value": 5882.800065,
+      "unrealized_pnl": -1041.955035,
+      "daily_pnl": -204.897079,
       "currency": "USD"
     },
     {
       "symbol": "CRWD",
       "position": 1.0,
       "average_price": 237.0,
-      "market_price": 272.153809,
-      "market_value": 272.153809,
-      "unrealized_pnl": 35.153809,
-      "daily_pnl": 9.023809,
+      "market_price": 269.475311,
+      "market_value": 269.475311,
+      "unrealized_pnl": 32.475311,
+      "daily_pnl": -2.624689,
       "currency": "USD"
     },
     {
       "symbol": "NET",
       "position": 0.1,
       "average_price": 241.45,
-      "market_price": 416.779999,
-      "market_value": 41.678,
-      "unrealized_pnl": 17.533,
-      "daily_pnl": 1.924,
+      "market_price": 409.26001,
+      "market_value": 40.926001,
+      "unrealized_pnl": 16.781001,
+      "daily_pnl": -0.774999,
       "currency": "USD"
     }
   ],
@@ -2600,13 +2600,6 @@
       "size": 1.0,
       "price": 352.0,
       "trade_time": "2026-10-02T14:24:08Z"
-    },
-    {
-      "symbol": "GLND",
-      "side": "BUY",
-      "size": 100.0,
-      "price": 4.7,
-      "trade_time": "2026-10-01T14:07:51Z"
     }
   ]
 }
