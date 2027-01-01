@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-31 16:02 ET",
+  "fetched_at": "2027-01-01 16:02 ET",
   "summary": {
     "currency": "USD",
-    "net_liquidation": 13394.83,
-    "gross_position_value": 16660.95,
+    "net_liquidation": 13406.75,
+    "gross_position_value": 16671.18,
     "total_cash_value": -3874.15,
-    "available_funds": 1350.84,
-    "buying_power": 5403.35,
+    "available_funds": 1314.07,
+    "buying_power": 5256.3,
     "dividends": 524.72,
     "leverage": "1.24"
   },
@@ -15,10 +15,10 @@
       "symbol": "SOXS",
       "position": 250.0,
       "average_price": 38.052003,
-      "market_price": 41.869999,
-      "market_value": 10467.499738,
-      "unrealized_pnl": 954.498938,
-      "daily_pnl": 504.999737,
+      "market_price": 41.849998,
+      "market_value": 10462.499612,
+      "unrealized_pnl": 949.498812,
+      "daily_pnl": -0.000387,
       "currency": "USD"
     },
     {
@@ -28,31 +28,38 @@
       "market_price": 168.080002,
       "market_value": 5882.800065,
       "unrealized_pnl": -1041.955035,
-      "daily_pnl": -204.897079,
+      "daily_pnl": 6.5e-05,
       "currency": "USD"
     },
     {
       "symbol": "CRWD",
       "position": 1.0,
       "average_price": 237.0,
-      "market_price": 269.475311,
-      "market_value": 269.475311,
-      "unrealized_pnl": 32.475311,
-      "daily_pnl": -2.624689,
+      "market_price": 269.570007,
+      "market_value": 269.570007,
+      "unrealized_pnl": 32.570007,
+      "daily_pnl": 7e-06,
       "currency": "USD"
     },
     {
       "symbol": "NET",
       "position": 0.1,
       "average_price": 241.45,
-      "market_price": 409.26001,
-      "market_value": 40.926001,
-      "unrealized_pnl": 16.781001,
-      "daily_pnl": -0.774999,
+      "market_price": 410.410004,
+      "market_value": 41.041,
+      "unrealized_pnl": 16.896,
+      "daily_pnl": 0.0,
       "currency": "USD"
     }
   ],
   "trades": [
+    {
+      "symbol": "MRNA",
+      "side": "SELL",
+      "size": 2.0,
+      "price": 0.0,
+      "trade_time": "2027-01-01T03:59:49Z"
+    },
     {
       "symbol": "SOXS",
       "side": "BUY",
@@ -2502,104 +2509,6 @@
       "size": 150.0,
       "price": 3.75,
       "trade_time": "2026-10-05T16:49:18Z"
-    },
-    {
-      "symbol": "SOXL",
-      "side": "BUY",
-      "size": 20.0,
-      "price": 167.4,
-      "trade_time": "2026-10-02T15:03:14Z"
-    },
-    {
-      "symbol": "INTW",
-      "side": "BUY",
-      "size": 30.0,
-      "price": 33.0,
-      "trade_time": "2026-10-02T14:52:26Z"
-    },
-    {
-      "symbol": "SOXL",
-      "side": "BUY",
-      "size": 100.0,
-      "price": 168.0,
-      "trade_time": "2026-10-02T14:44:04Z"
-    },
-    {
-      "symbol": "INTW",
-      "side": "BUY",
-      "size": 20.0,
-      "price": 33.65,
-      "trade_time": "2026-10-02T14:37:17Z"
-    },
-    {
-      "symbol": "AMDL",
-      "side": "BUY",
-      "size": 20.0,
-      "price": 86.3,
-      "trade_time": "2026-10-02T14:35:15Z"
-    },
-    {
-      "symbol": "CRWD",
-      "side": "BUY",
-      "size": 0.5,
-      "price": 270.92,
-      "trade_time": "2026-10-02T14:32:33Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "SELL",
-      "size": 100.0,
-      "price": 129.61,
-      "trade_time": "2026-10-02T14:32:13Z"
-    },
-    {
-      "symbol": "MRNX",
-      "side": "SELL",
-      "size": 50.0,
-      "price": 129.955,
-      "trade_time": "2026-10-02T14:31:41Z"
-    },
-    {
-      "symbol": "AMDL",
-      "side": "BUY",
-      "size": 20.0,
-      "price": 87.0697,
-      "trade_time": "2026-10-02T14:30:05Z"
-    },
-    {
-      "symbol": "AMDL",
-      "side": "BUY",
-      "size": 20.0,
-      "price": 87.07,
-      "trade_time": "2026-10-02T14:30:05Z"
-    },
-    {
-      "symbol": "INTW",
-      "side": "BUY",
-      "size": 30.0,
-      "price": 33.865,
-      "trade_time": "2026-10-02T14:29:30Z"
-    },
-    {
-      "symbol": "NET",
-      "side": "BUY",
-      "size": 0.5,
-      "price": 351.5,
-      "trade_time": "2026-10-02T14:29:28Z"
-    },
-    {
-      "symbol": "GLND",
-      "side": "SELL",
-      "size": 800.0,
-      "price": 4.15,
-      "trade_time": "2026-10-02T14:29:05Z"
-    },
-    {
-      "symbol": "NET",
-      "side": "BUY",
-      "size": 1.0,
-      "price": 352.0,
-      "trade_time": "2026-10-02T14:24:08Z"
     }
   ]
 }
