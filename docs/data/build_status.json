@@ -3,13 +3,13 @@
     "fetch_nav": {
       "ok": false,
       "message": "✗ Flex error 1012: Token has expired.   → 致命錯誤 (token 過期/無效/IP 限制/query 無效)，需人工處理 ",
-      "updated_at": "2027-01-01T22:24:17Z"
+      "updated_at": "2027-01-02T07:14:26Z"
     },
     "compute_metrics": {
       "ok": true,
       "message": "portfolio metrics updated",
-      "updated_at": "2027-01-01T22:24:19Z"
+      "updated_at": "2027-01-02T07:14:28Z"
     }
   },
-  "updated_at": "2027-01-01T22:24:19Z"
+  "updated_at": "2027-01-02T07:14:28Z"
 }
